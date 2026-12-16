@@ -34,7 +34,7 @@ Hi, I'm **Nguyen Trung Tin** (`@Vipwar` online) — a **Computer Science undergr
 With a background in specialized mathematics and competitive informatics, I enjoy exploring **algorithms, formal languages & compilers, functional concurrency, rule-based systems**, and building practical software projects in my spare time.
 
 - **Currently Studying:** B.S. in Computer Science @ UEH, Ho Chi Minh City
-- **Core Languages:** `Python` · `C++` · `C#` · `Haskell`
+- **Core Languages:** `Python` · `C++` · `C#` · `Haskell` *(+ `JavaScript`, `HTML5/CSS3`, `Java`, `Prolog`, `CLIPS`, `SQL`, `Batch` across projects)*
 - **Interests:** Competitive Programming, Automata & Compilers, Functional Systems, Game Engines, Applied AI
 - **Competitive Handles:** Codeforces ([`v1pwar`](https://codeforces.com/profile/v1pwar)) · LeetCode ([`Vipwar`](https://leetcode.com/u/Vipwar/))
 
@@ -80,6 +80,19 @@ Copy a badge line above and replace the label, hex color, and logo slug from htt
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
 -->
 
+### Web, Logic & Project Languages
+
+<p>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Prolog-74283C?style=flat-square" alt="Prolog" />
+  <img src="https://img.shields.io/badge/CLIPS-0F766E?style=flat-square" alt="CLIPS" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=sqlite&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/Batch-4D4D4D?style=flat-square&logo=gnubash&logoColor=white" alt="Batch" />
+</p>
+
 ### Frameworks, Engines & Tooling
 
 <p>
@@ -92,7 +105,8 @@ Copy a badge line above and replace the label, hex color, and logo slug from htt
   <img src="https://img.shields.io/badge/PyQt-41CD52?style=flat-square&logo=qt&logoColor=white" alt="PyQt" />
   <img src="https://img.shields.io/badge/.NET%20%2F%20WinForms-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET / WinForms" />
   <img src="https://img.shields.io/badge/Apache%20TinkerPop-D22128?style=flat-square&logo=apache&logoColor=white" alt="Apache TinkerPop Gremlin" />
-  <img src="https://img.shields.io/badge/Drools%20%E2%80%A2%20CLIPS%20%E2%80%A2%20Prolog-0F766E?style=flat-square" alt="Drools, CLIPS, Prolog" />
+  <img src="https://img.shields.io/badge/Apache%20KIE%20%2F%20Drools-0F766E?style=flat-square" alt="Apache KIE / Drools" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
 </p>

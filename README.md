@@ -58,7 +58,7 @@ With a background in specialized mathematics and competitive informatics, I enjo
 
 | Institution | Program | Honors & Activities |
 | :--- | :--- | :--- |
-| **University of Economics Ho Chi Minh City (UEH)** | B.S. in Computer Science | • **3rd Prize** — Vietnam Olympiad in Informatics for University Students (*OLP Tin học Sinh viên Việt Nam*, **Specialized / Pro Division**)<br>• Participated in ICPC Vietnam 2026 (Southern Provincial & National Rounds) |
+| **University of Economics Ho Chi Minh City (UEH)** | B.S. in Computer Science | • **3rd Prize** — Vietnam Olympiad in Informatics for University Students (*OLP Tin học Sinh viên Việt Nam*, **Specialized / Pro Division**)<br>• Participated in ICPC Vietnam 2026 (Southern Provincial & National Rounds)<br>• Participated in Vietnam Student AI Olympiad 2026 (*OlpAI'26* — Southern Regional Round) |
 | **Gia Dinh High School** *(Ho Chi Minh City)* | Specialized Mathematics Class (*Lớp Chuyên Toán*) | • **2nd Prize** — Ho Chi Minh City Mathematics Olympiad<br>• **3rd Prize** — Ho Chi Minh City Informatics Olympiad |
 | **Ha Huy Tap Secondary School** *(Ho Chi Minh City)* | Honors / Selective Class (*Lớp Chọn*) | • **3rd Prize** — Ho Chi Minh City Excellence Student Competition in Mathematics<br>• **3rd Prize** — Ho Chi Minh City Handheld Calculator Mathematics Competition |
 

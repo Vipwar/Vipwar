@@ -1,14 +1,5 @@
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-    <img alt="Nguyen Trung Tin — Computer Science @ UEH" src="./assets/banner-dark.svg" width="100%" />
-  </picture>
-
-  <!--
-  ZERO-UPLOAD ALTERNATIVE:
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e293b,100:0f766e&height=210&section=header&text=Nguyen%20Trung%20Tin&fontSize=50&fontColor=f0f6fc&fontAlignY=38&desc=Computer%20Science%20%40%20UEH%20%E2%80%A2%20Algorithms%20%26%20Software%20Engineering&descSize=17&descAlignY=62" width="100%" alt="Nguyen Trung Tin Header" />
-  -->
+  <img alt="Nguyen Trung Tin — Computer Science @ UEH" src="./assets/banner-cat.png" width="100%" />
 
   <br />
 
@@ -40,11 +31,11 @@
 
 Hi, I'm **Nguyen Trung Tin** (`@Vipwar` online) — a **Computer Science undergraduate at the University of Economics Ho Chi Minh City (UEH)**.
 
-With a background in specialized mathematics and competitive informatics, I enjoy exploring **algorithms, formal languages & compilers, rule-based systems, machine learning**, and building practical software projects in my spare time.
+With a background in specialized mathematics and competitive informatics, I enjoy exploring **algorithms, formal languages & compilers, functional concurrency, rule-based systems**, and building practical software projects in my spare time.
 
 - **Currently Studying:** B.S. in Computer Science @ UEH, Ho Chi Minh City
 - **Core Languages:** `Python` · `C++` · `C#` · `Haskell`
-- **Interests:** Competitive Programming, Automata & Compilers, Graph Theory, Applied AI
+- **Interests:** Competitive Programming, Automata & Compilers, Functional Systems, Game Engines, Applied AI
 - **Competitive Handles:** Codeforces ([`v1pwar`](https://codeforces.com/profile/v1pwar)) · LeetCode ([`Vipwar`](https://leetcode.com/u/Vipwar/))
 
 ---
@@ -53,12 +44,9 @@ With a background in specialized mathematics and competitive informatics, I enjo
 
 | Project | Description | Core Stack |
 | :--- | :--- | :--- |
+| [**Tank Battle Arena**](https://github.com/Vipwar/TankBattleArena) | Real-time multiplayer tactical tank game built around a pure functional Haskell engine and authoritative 30 Hz STM server (`TVar`/`TChan`, TCP & UDP LAN auto-discovery), powering both a 60 FPS OpenGL/Gloss desktop client (WinMM audio & Windows IME FFI bypass) and an HTML5 Canvas/WebSocket web client via Python Tornado, with BFS Bot AI, a custom zero-dependency parser combinator, `par`/`pseq` parallelism, and 130 test specs across 14 groups. | `Haskell` `STM` `OpenGL/Gloss` `Tornado` `HTML5 Canvas` |
 | [**Automata-Based Lexical Analyzer**](https://github.com/Vipwar/nnht_nhom-6_T13)<br>[![CI](https://github.com/Vipwar/nnht_nhom-6_T13/actions/workflows/ci.yml/badge.svg)](https://github.com/Vipwar/nnht_nhom-6_T13/actions/workflows/ci.yml) | Zero-dependency Python compiler frontend (no `re` library): recursive-descent regex parser, Thompson ε-NFA, subset construction, Moore & Hopcroft DFA minimization, direct `followpos` RE→DFA, GNFA reverse Kleene elimination, Myhill-Nerode & product automaton equivalence checks, JFLAP 7.x `.jff` I/O, $O(n)$ Maximal Munch scanner, and Flex-style Python lexer generator. | `Python` `Compilers` `Automata` |
 | [**Rule-Based Credit Risk DSS**](https://github.com/Vipwar/dss-nhom1-de08-drools)<br>[![CI](https://github.com/Vipwar/dss-nhom1-de08-drools/actions/workflows/ci.yml/badge.svg)](https://github.com/Vipwar/dss-nhom1-de08-drools/actions/workflows/ci.yml) | Pure-Python inference engine modeling Apache KIE / Drools: `.drl` & CSV decision-table parser, safe AST evaluator, Rete/PHREAK network, Truth Maintenance System (`insertLogical`), Basel III credit risk metrics (`PD`, `LGD`, `EAD`, `EL`, `RAROC`), stress-test API, backward goal seeking, and cross-verification against CLIPS, Prolog, and Java Drools 8. | `Python` `Rete/PHREAK` `Drools` `CLIPS` `Prolog` |
-| [**TSP Metaheuristic Solver (GA vs. ACO)**](https://github.com/Vipwar/TSP_GA_ACO-) | Comparative Traveling Salesman Problem optimization suite evaluating Genetic Algorithms and Ant Colony Optimization with interactive GUI route visualization. | `Python` `Genetic Algorithm` `ACO` |
-| [**Graph Theory & TinkerPop Explorer**](https://github.com/Vipwar/do-an-cuoi-ki-ltdt-nhom_12-apche-tinkerpop-gremlin) | Desktop graph analytics and traversal visualizer backed by Apache TinkerPop Gremlin, NetworkX, Matplotlib, and PyQt. | `Python` `Apache TinkerPop` `PyQt` `NetworkX` |
-| [**Softmax Regression ML Diagnostics**](https://github.com/Vipwar/DoAn_Softmax_MachineLearning_Test01_27032026) | Multiclass Softmax Regression workbench featuring real-world dirty-data preprocessing, cross-validation stability scoring, class-imbalance detection, and overfitting/underfitting diagnostics. | `Python` `Streamlit` `scikit-learn` `pandas` |
-| [**SHA-256 Hash-Bucketed Blockchain**](https://github.com/Vipwar/do_an_cuoi_ki_DSA_nhom13) | Desktop data-structures prototype combining cryptographic SHA-256 block chaining with hash-table bucket indexing. | `C#` `.NET WinForms` `SHA-256` |
 | **Meow PDF** *(Personal Side Project · Private for now)* | A fun personal side project: lightweight AI-assisted PDF translator built with FastAPI & PyMuPDF that preserves original layouts and math formulas (web link will be added once published). | `Python` `FastAPI` `PyMuPDF` |
 
 ---
@@ -96,6 +84,9 @@ Copy a badge line above and replace the label, hex color, and logo slug from htt
 
 <p>
   <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Tornado-1E293B?style=flat-square" alt="Tornado" />
+  <img src="https://img.shields.io/badge/OpenGL%20%2F%20Gloss-5586A4?style=flat-square&logo=opengl&logoColor=white" alt="OpenGL / Gloss" />
+  <img src="https://img.shields.io/badge/HTML5%20Canvas-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5 Canvas" />
   <img src="https://img.shields.io/badge/PyMuPDF-1E293B?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="PyMuPDF" />
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
   <img src="https://img.shields.io/badge/PyQt-41CD52?style=flat-square&logo=qt&logoColor=white" alt="PyQt" />
@@ -107,7 +98,7 @@ Copy a badge line above and replace the label, hex color, and logo slug from htt
 </p>
 
 ### Computer Science Foundations
-`Algorithms & Data Structures` · `Competitive Programming` · `Formal Languages & Automata` · `Compiler Frontends` · `Graph Theory` · `Rule-Based AI & Inference Engines` · `Applied Machine Learning`
+`Algorithms & Data Structures` · `Competitive Programming` · `Formal Languages & Automata` · `Compiler Frontends` · `Functional Systems & STM` · `Graph Theory` · `Rule-Based AI & Inference Engines` · `Applied Machine Learning`
 
 ---
 

@@ -12,6 +12,9 @@
     <a href="https://leetcode.com/u/Vipwar/">
       <img src="https://img.shields.io/badge/LeetCode-Vipwar-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode Vipwar" />
     </a>
+    <a href="https://oj.vnoi.info/user/tinn5377">
+      <img src="https://img.shields.io/badge/VNOI-tinn5377-C62828?style=flat-square&logoColor=white" alt="VNOI tinn5377" />
+    </a>
     <br />
     <a href="mailto:tinn5377@gmail.com">
       <img src="https://img.shields.io/badge/Email-tinn5377%40gmail.com-0f766e?style=flat-square&logo=gmail&logoColor=white" alt="Email tinn5377@gmail.com" />
@@ -36,7 +39,7 @@ With a background in specialized mathematics and competitive informatics, I enjo
 - **Currently Studying:** B.S. in Computer Science @ UEH, Ho Chi Minh City
 - **Core Languages:** `Python` · `C++` · `C#` · `Haskell` *(+ `JavaScript`, `HTML5/CSS3`, `Java`, `Prolog`, `CLIPS`, `SQL`, `Batch` across projects)*
 - **Interests:** Competitive Programming, Automata & Compilers, Functional Systems, Game Engines, Applied AI
-- **Competitive Handles:** Codeforces ([`v1pwar`](https://codeforces.com/profile/v1pwar)) · LeetCode ([`Vipwar`](https://leetcode.com/u/Vipwar/))
+- **Competitive Handles:** Codeforces ([`v1pwar`](https://codeforces.com/profile/v1pwar)) · LeetCode ([`Vipwar`](https://leetcode.com/u/Vipwar/)) · VNOI ([`tinn5377`](https://oj.vnoi.info/user/tinn5377))
 
 ---
 
@@ -141,6 +144,7 @@ OPTIONAL GITHUB STATS (Note: public vercel instances can occasionally hit rate l
 - **Email:** [tinn5377@gmail.com](mailto:tinn5377@gmail.com)
 - **Codeforces:** [v1pwar](https://codeforces.com/profile/v1pwar)
 - **LeetCode:** [Vipwar](https://leetcode.com/u/Vipwar/)
+- **VNOI (VNOJ):** [tinn5377](https://oj.vnoi.info/user/tinn5377)
 - **Instagram:** [@trungting_](https://www.instagram.com/trungting_/)
 - **Facebook:** [t1i2n4t5](https://www.facebook.com/t1i2n4t5/)
 - **GitHub:** [github.com/Vipwar](https://github.com/Vipwar)

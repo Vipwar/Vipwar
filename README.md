@@ -54,7 +54,7 @@ With a background in specialized mathematics and competitive informatics, I enjo
 | Project | Description | Core Stack |
 | :--- | :--- | :--- |
 | [**Automata-Based Lexical Analyzer**](https://github.com/Vipwar/nnht_nhom-6_T13)<br>[![CI](https://github.com/Vipwar/nnht_nhom-6_T13/actions/workflows/ci.yml/badge.svg)](https://github.com/Vipwar/nnht_nhom-6_T13/actions/workflows/ci.yml) | Zero-dependency Python compiler frontend (no `re` library): recursive-descent regex parser, Thompson ε-NFA, subset construction, Moore & Hopcroft DFA minimization, direct `followpos` RE→DFA, GNFA reverse Kleene elimination, Myhill-Nerode & product automaton equivalence checks, JFLAP 7.x `.jff` I/O, $O(n)$ Maximal Munch scanner, and Flex-style Python lexer generator. | `Python` `Compilers` `Automata` |
-| [**Rule-Based Credit Risk DSS**](https://github.com/Vipwar/dss-nhom1-de08-drools)<br>[![CI](https://github.com/Vipwar/dss-nhom1-de08-drools/actions/workflows/ci.yml)](https://github.com/Vipwar/dss-nhom1-de08-drools/actions/workflows/ci.yml) | Pure-Python inference engine modeling Apache KIE / Drools: `.drl` & CSV decision-table parser, safe AST evaluator, Rete/PHREAK network, Truth Maintenance System (`insertLogical`), Basel III credit risk metrics (`PD`, `LGD`, `EAD`, `EL`, `RAROC`), stress-test API, backward goal seeking, and cross-verification against CLIPS, Prolog, and Java Drools 8. | `Python` `Rete/PHREAK` `Drools` `CLIPS` `Prolog` |
+| [**Rule-Based Credit Risk DSS**](https://github.com/Vipwar/dss-nhom1-de08-drools)<br>[![CI](https://github.com/Vipwar/dss-nhom1-de08-drools/actions/workflows/ci.yml/badge.svg)](https://github.com/Vipwar/dss-nhom1-de08-drools/actions/workflows/ci.yml) | Pure-Python inference engine modeling Apache KIE / Drools: `.drl` & CSV decision-table parser, safe AST evaluator, Rete/PHREAK network, Truth Maintenance System (`insertLogical`), Basel III credit risk metrics (`PD`, `LGD`, `EAD`, `EL`, `RAROC`), stress-test API, backward goal seeking, and cross-verification against CLIPS, Prolog, and Java Drools 8. | `Python` `Rete/PHREAK` `Drools` `CLIPS` `Prolog` |
 | [**TSP Metaheuristic Solver (GA vs. ACO)**](https://github.com/Vipwar/TSP_GA_ACO-) | Comparative Traveling Salesman Problem optimization suite evaluating Genetic Algorithms and Ant Colony Optimization with interactive GUI route visualization. | `Python` `Genetic Algorithm` `ACO` |
 | [**Graph Theory & TinkerPop Explorer**](https://github.com/Vipwar/do-an-cuoi-ki-ltdt-nhom_12-apche-tinkerpop-gremlin) | Desktop graph analytics and traversal visualizer backed by Apache TinkerPop Gremlin, NetworkX, Matplotlib, and PyQt. | `Python` `Apache TinkerPop` `PyQt` `NetworkX` |
 | [**Softmax Regression ML Diagnostics**](https://github.com/Vipwar/DoAn_Softmax_MachineLearning_Test01_27032026) | Multiclass Softmax Regression workbench featuring real-world dirty-data preprocessing, cross-validation stability scoring, class-imbalance detection, and overfitting/underfitting diagnostics. | `Python` `Streamlit` `scikit-learn` `pandas` |
@@ -113,14 +113,6 @@ Copy a badge line above and replace the label, hex color, and logo slug from htt
 
 ## Contribution Activity
 
-<!--
-STEP TO ACTIVATE THE CONTRIBUTION SNAKE:
-1. Add `.github/workflows/snake.yml` in your `Vipwar/Vipwar` repository.
-2. Run the "Generate Contribution Snake" workflow once manually in GitHub -> Actions.
-3. Once the `output` branch is created, delete the surrounding HTML comment markers below!
--->
-
-<!--
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vipwar/Vipwar/output/github-contribution-grid-snake-dark.svg" />
@@ -128,7 +120,6 @@ STEP TO ACTIVATE THE CONTRIBUTION SNAKE:
     <img alt="Vipwar GitHub Contribution Snake" src="https://raw.githubusercontent.com/Vipwar/Vipwar/output/github-contribution-grid-snake-dark.svg" width="100%" />
   </picture>
 </div>
--->
 
 <!--
 OPTIONAL GITHUB STATS (Note: public vercel instances can occasionally hit rate limits; self-hosting is recommended for 100% uptime):
